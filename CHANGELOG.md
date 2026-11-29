@@ -1,5 +1,9 @@
 ## Changelog
 
+### v6.0.6
+
+- Fix: the Ecommerce Enhanced log tables are created on update when an instance lacks them, so the visits log and the reports no longer fail with a missing table error.
+
 ### v6.0.5
 
 - Fix: the locked Premium report cards no longer show on websites where ecommerce is off, so the Ecommerce menu only appears on ecommerce websites.
